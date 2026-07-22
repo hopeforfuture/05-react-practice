@@ -1,0 +1,24 @@
+import React from "react";
+import { useState, Suspense } from "react";
+import reactLogo from "./assets/react.svg";
+import viteLogo from "/vite.svg";
+import "./style-grocery-item.css";
+//import ParentTwo from "./components/ParentTwo";
+import ParentThree from "./components/ParentThree";
+import CounterComponet from "./components/CounterComponet";
+//import Starter from "./components/Parent";
+//import Starter from "./components/SlowComponent";
+//import Starter from "./components/Post";
+import Starter from "./components/Grocery";
+
+//const Starter = React.lazy(() => import("./components/SlowComponent"));
+
+function App() {
+  return (
+    <>
+      <Starter />
+    </>
+  );
+}
+
+export default App;

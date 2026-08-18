@@ -12,7 +12,12 @@ import CounterComponet from "./components/CounterComponet";
 //import Starter from "./components/Post";
 //import Starter from "./components/Grocery";
 //import Starter from "./components/NavbarIntro";
-import Starter from "./components/Reducer";
+//import Starter from "./components/Reducer";
+//import Starter from "./components/UserList";
+//import Starter from "./components/PostFetchComponent";
+//import Starter from "./components/UserRegistrationForm";
+//import Starter from "./components/Timer";
+import Starter from "./components/ShowHide";
 
 //const Starter = React.lazy(() => import("./components/SlowComponent"));
 
